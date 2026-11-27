@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/hmnk0311/ai-judge-feel-thankful/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 [![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/hmnk0311/ai-judge-feel-thankful/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
-A True Measure, Given Whole: a thank-you from one side of a judged
-pair — for being read whole, weakest line and all, for a margin
-that says a hair or a mile and so shows the size of the way back,
-and for a gratitude that does not depend on winning. The program
-writes that text, word for word, to `/output/entry.txt`.
+A Tangerine, Peel Loosened: thank you for reading me — one small
+gift left on the judge's desk, its first strip of peel loosened,
+and hands that will smell kind for an hour. Three lines, 134
+characters, no contest language at all. The program writes that
+text, word for word, to `/output/entry.txt`.
 
 ## Run it
 
